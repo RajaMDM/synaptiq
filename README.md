@@ -1,13 +1,12 @@
 # 🧪 SYNAPTIQ
 
-> **The Intelligent Data Management Learning System — packaged as a single React component you drop into anything.**
+> **A single React component covering the data lifecycle — Sources, ETL/ELT, DQ, MDM, Consumption, Reverse Sync. Drop it in. MIT-licensed.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-10B981?style=for-the-badge)](LICENSE)
 [![Single file](https://img.shields.io/badge/single--file-React%20component-61DAFB?style=for-the-badge)]()
 [![Stages](https://img.shields.io/badge/Stages-6-F59E0B?style=for-the-badge)]()
-[![Status](https://img.shields.io/badge/Status-Drop--in%20ready-0EA5E9?style=for-the-badge)]()
 
-SYNAPTIQ is a **headless, embeddable** interactive walkthrough of the modern enterprise data lifecycle — Data Sources, ETL/ELT, Data Quality, MDM, Consumption, and Reverse Sync. Each stage ships with deep-dive content cards, scenario exercises, board-style quizzes, an AI-in-the-stage section, and a zone-based interactive architecture diagram. Drop the file into your training site, internal wiki, onboarding flow, or product documentation — wherever a slide deck would otherwise have been.
+SYNAPTIQ is an embeddable React component that walks through six stages of the enterprise data lifecycle. Each stage carries content cards, a scenario exercise, a five-question quiz, an AI-in-the-stage section, and a zone-based architecture diagram. Drop the file into your training site, internal wiki, or onboarding flow.
 
 ---
 
@@ -24,7 +23,7 @@ These are deliberately different shipping formats for the same underlying expert
 | **AI** | Live AI tutors + workbenches | AI **content sections per stage**, no live AI calls |
 | **Output** | Live tool you log into | `<SYNAPTIQApp />` you render |
 
-If you want a live, AI-powered, multi-role learning platform, go to The MDM Lab. If you want a richly-detailed component you can embed in your own React app and customise, you're in the right place.
+If you want a live, AI-powered, multi-role learning platform, go to The MDM Lab. If you want a component you can embed in your own React app and customise, you're in the right place.
 
 ---
 
